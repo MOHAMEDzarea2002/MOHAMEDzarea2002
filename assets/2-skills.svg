@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-labelledby="skTitle skDesc">
+  <title id="skTitle">Tech stack</title>
+  <desc id="skDesc">React, TypeScript, JavaScript, Node.js, Express, MongoDB, Redux, Tailwind, Firebase and Git.</desc>
+  <style>
+    @keyframes chip0 {
+      0%, 0.0% { opacity: 0; transform: translateY(7px); }
+      6.0% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip1 {
+      0%, 1.7% { opacity: 0; transform: translateY(7px); }
+      7.7% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip2 {
+      0%, 3.4% { opacity: 0; transform: translateY(7px); }
+      9.4% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip3 {
+      0%, 5.1% { opacity: 0; transform: translateY(7px); }
+      11.1% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip4 {
+      0%, 6.8% { opacity: 0; transform: translateY(7px); }
+      12.8% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip5 {
+      0%, 8.5% { opacity: 0; transform: translateY(7px); }
+      14.5% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip6 {
+      0%, 10.2% { opacity: 0; transform: translateY(7px); }
+      16.2% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip7 {
+      0%, 11.9% { opacity: 0; transform: translateY(7px); }
+      17.9% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip8 {
+      0%, 13.6% { opacity: 0; transform: translateY(7px); }
+      19.6% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    @keyframes chip9 {
+      0%, 15.3% { opacity: 0; transform: translateY(7px); }
+      21.3% { opacity: 1; transform: translateY(0); }
+      88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(0); }
+    }
+    #c0 { animation: chip0 16s linear infinite both; }
+    #c1 { animation: chip1 16s linear infinite both; }
+    #c2 { animation: chip2 16s linear infinite both; }
+    #c3 { animation: chip3 16s linear infinite both; }
+    #c4 { animation: chip4 16s linear infinite both; }
+    #c5 { animation: chip5 16s linear infinite both; }
+    #c6 { animation: chip6 16s linear infinite both; }
+    #c7 { animation: chip7 16s linear infinite both; }
+    #c8 { animation: chip8 16s linear infinite both; }
+    #c9 { animation: chip9 16s linear infinite both; }
+    @media (prefers-reduced-motion: reduce) {
+      #c0, #c1, #c2, #c3, #c4, #c5, #c6, #c7, #c8, #c9 { animation: none !important; }
+    }
+  </style>
+  <rect width="1200" height="160" fill="#0B1220"/>
+  <g id="c0">
+    <rect x="196.0" y="32.0" width="112" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="252.0" y="60" text-anchor="middle" textLength="66" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">React</text>
+  </g>
+  <g id="c1">
+    <rect x="326.0" y="32.0" width="174" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="413.0" y="60" text-anchor="middle" textLength="128" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">TypeScript</text>
+  </g>
+  <g id="c2">
+    <rect x="518.0" y="32.0" width="174" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="605.0" y="60" text-anchor="middle" textLength="128" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">JavaScript</text>
+  </g>
+  <g id="c3">
+    <rect x="710.0" y="32.0" width="138" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="779.0" y="60" text-anchor="middle" textLength="92" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">Node.js</text>
+  </g>
+  <g id="c4">
+    <rect x="866.0" y="32.0" width="138" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="935.0" y="60" text-anchor="middle" textLength="92" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">Express</text>
+  </g>
+  <g id="c5">
+    <rect x="244.0" y="88.0" width="142" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="315.0" y="116" text-anchor="middle" textLength="96" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">MongoDB</text>
+  </g>
+  <g id="c6">
+    <rect x="404.0" y="88.0" width="112" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="460.0" y="116" text-anchor="middle" textLength="66" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">Redux</text>
+  </g>
+  <g id="c7">
+    <rect x="534.0" y="88.0" width="150" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="609.0" y="116" text-anchor="middle" textLength="104" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">Tailwind</text>
+  </g>
+  <g id="c8">
+    <rect x="702.0" y="88.0" width="150" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="777.0" y="116" text-anchor="middle" textLength="104" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">Firebase</text>
+  </g>
+  <g id="c9">
+    <rect x="870.0" y="88.0" width="86" height="40" rx="7" fill="#0F1828" stroke="#D4AF6A" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="913.0" y="116" text-anchor="middle" textLength="40" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="22" fill="#F2E6CE">Git</text>
+  </g>
+</svg>

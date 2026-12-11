@@ -1,0 +1,401 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">MO Zarea, full-stack web developer</title>
+  <desc id="heroDesc">A three dimensional name plate: MO Zarea, Full-Stack Developer, React, Node.js, Express and MongoDB.</desc>
+  <style>
+    #hero  { transform-box: view-box; transform-origin: 600px 140px; animation: heroRise 10s linear infinite both; }
+    #all   { animation: heroFade 10s linear infinite both; }
+    #sub   { animation: subUp 10s linear infinite both; }
+    #stack { animation: stackUp 10s linear infinite both; }
+    #sheen use { opacity: 0; }
+    #sheen use:nth-of-type(1) { animation: sh0 10s linear infinite both; }
+    #sheen use:nth-of-type(2) { animation: sh1 10s linear infinite both; }
+    #sheen use:nth-of-type(3) { animation: sh2 10s linear infinite both; }
+    #sheen use:nth-of-type(4) { animation: sh3 10s linear infinite both; }
+    #sheen use:nth-of-type(5) { animation: sh4 10s linear infinite both; }
+    #sheen use:nth-of-type(6) { animation: sh5 10s linear infinite both; }
+    #sheen use:nth-of-type(7) { animation: sh6 10s linear infinite both; }
+    #sheen use:nth-of-type(8) { animation: sh7 10s linear infinite both; }
+    #sheen use:nth-of-type(9) { animation: sh8 10s linear infinite both; }
+    #sheen use:nth-of-type(10) { animation: sh9 10s linear infinite both; }
+    #sheen use:nth-of-type(11) { animation: sh10 10s linear infinite both; }
+    #sheen use:nth-of-type(12) { animation: sh11 10s linear infinite both; }
+    #sheen use:nth-of-type(13) { animation: sh12 10s linear infinite both; }
+    #sheen use:nth-of-type(14) { animation: sh13 10s linear infinite both; }
+    #sheen use:nth-of-type(15) { animation: sh14 10s linear infinite both; }
+    #sheen use:nth-of-type(16) { animation: sh15 10s linear infinite both; }
+    #sheen use:nth-of-type(17) { animation: sh16 10s linear infinite both; }
+    #sheen use:nth-of-type(18) { animation: sh17 10s linear infinite both; }
+    #sheen use:nth-of-type(19) { animation: sh18 10s linear infinite both; }
+    #sheen use:nth-of-type(20) { animation: sh19 10s linear infinite both; }
+    #sheen use:nth-of-type(21) { animation: sh20 10s linear infinite both; }
+    #sheen use:nth-of-type(22) { animation: sh21 10s linear infinite both; }
+    #sheen use:nth-of-type(23) { animation: sh22 10s linear infinite both; }
+    #sheen use:nth-of-type(24) { animation: sh23 10s linear infinite both; }
+    #sheen use:nth-of-type(25) { animation: sh24 10s linear infinite both; }
+    #sheen use:nth-of-type(26) { animation: sh25 10s linear infinite both; }
+    @keyframes heroRise {
+      0%   { opacity: 0; transform: perspective(1200px) translateY(34px) scale(0.88) rotateY(-42deg); }
+      14%  { opacity: 1; }
+      26%  { opacity: 1; transform: perspective(1200px) translateY(0) scale(1) rotateY(0deg); }
+      100% { opacity: 1; transform: perspective(1200px) translateY(0) scale(1) rotateY(0deg); }
+    }
+    @keyframes heroFade {
+      0%   { opacity: 1; }
+      86%  { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes subUp {
+      0%, 46% { opacity: 0; transform: translateY(12px); }
+      56%     { opacity: 1; transform: translateY(0); }
+      100%    { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes stackUp {
+      0%, 54% { opacity: 0; transform: translateY(10px); }
+      64%     { opacity: 1; transform: translateY(0); }
+      100%    { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sh0 {
+      0%, 24.96% { opacity: 0; }
+      26.00% { opacity: 1; }
+      27.04%, 100% { opacity: 0; }
+    }
+    @keyframes sh1 {
+      0%, 26.00% { opacity: 0; }
+      27.04% { opacity: 1; }
+      28.08%, 100% { opacity: 0; }
+    }
+    @keyframes sh2 {
+      0%, 27.04% { opacity: 0; }
+      28.08% { opacity: 1; }
+      29.12%, 100% { opacity: 0; }
+    }
+    @keyframes sh3 {
+      0%, 28.08% { opacity: 0; }
+      29.12% { opacity: 1; }
+      30.16%, 100% { opacity: 0; }
+    }
+    @keyframes sh4 {
+      0%, 29.12% { opacity: 0; }
+      30.16% { opacity: 1; }
+      31.20%, 100% { opacity: 0; }
+    }
+    @keyframes sh5 {
+      0%, 30.16% { opacity: 0; }
+      31.20% { opacity: 1; }
+      32.24%, 100% { opacity: 0; }
+    }
+    @keyframes sh6 {
+      0%, 31.20% { opacity: 0; }
+      32.24% { opacity: 1; }
+      33.28%, 100% { opacity: 0; }
+    }
+    @keyframes sh7 {
+      0%, 32.24% { opacity: 0; }
+      33.28% { opacity: 1; }
+      34.32%, 100% { opacity: 0; }
+    }
+    @keyframes sh8 {
+      0%, 33.28% { opacity: 0; }
+      34.32% { opacity: 1; }
+      35.36%, 100% { opacity: 0; }
+    }
+    @keyframes sh9 {
+      0%, 34.32% { opacity: 0; }
+      35.36% { opacity: 1; }
+      36.40%, 100% { opacity: 0; }
+    }
+    @keyframes sh10 {
+      0%, 35.36% { opacity: 0; }
+      36.40% { opacity: 1; }
+      37.44%, 100% { opacity: 0; }
+    }
+    @keyframes sh11 {
+      0%, 36.40% { opacity: 0; }
+      37.44% { opacity: 1; }
+      38.48%, 100% { opacity: 0; }
+    }
+    @keyframes sh12 {
+      0%, 37.44% { opacity: 0; }
+      38.48% { opacity: 1; }
+      39.52%, 100% { opacity: 0; }
+    }
+    @keyframes sh13 {
+      0%, 38.48% { opacity: 0; }
+      39.52% { opacity: 1; }
+      40.56%, 100% { opacity: 0; }
+    }
+    @keyframes sh14 {
+      0%, 39.52% { opacity: 0; }
+      40.56% { opacity: 1; }
+      41.60%, 100% { opacity: 0; }
+    }
+    @keyframes sh15 {
+      0%, 40.56% { opacity: 0; }
+      41.60% { opacity: 1; }
+      42.64%, 100% { opacity: 0; }
+    }
+    @keyframes sh16 {
+      0%, 41.60% { opacity: 0; }
+      42.64% { opacity: 1; }
+      43.68%, 100% { opacity: 0; }
+    }
+    @keyframes sh17 {
+      0%, 42.64% { opacity: 0; }
+      43.68% { opacity: 1; }
+      44.72%, 100% { opacity: 0; }
+    }
+    @keyframes sh18 {
+      0%, 43.68% { opacity: 0; }
+      44.72% { opacity: 1; }
+      45.76%, 100% { opacity: 0; }
+    }
+    @keyframes sh19 {
+      0%, 44.72% { opacity: 0; }
+      45.76% { opacity: 1; }
+      46.80%, 100% { opacity: 0; }
+    }
+    @keyframes sh20 {
+      0%, 45.76% { opacity: 0; }
+      46.80% { opacity: 1; }
+      47.84%, 100% { opacity: 0; }
+    }
+    @keyframes sh21 {
+      0%, 46.80% { opacity: 0; }
+      47.84% { opacity: 1; }
+      48.88%, 100% { opacity: 0; }
+    }
+    @keyframes sh22 {
+      0%, 47.84% { opacity: 0; }
+      48.88% { opacity: 1; }
+      49.92%, 100% { opacity: 0; }
+    }
+    @keyframes sh23 {
+      0%, 48.88% { opacity: 0; }
+      49.92% { opacity: 1; }
+      50.96%, 100% { opacity: 0; }
+    }
+    @keyframes sh24 {
+      0%, 49.92% { opacity: 0; }
+      50.96% { opacity: 1; }
+      52.00%, 100% { opacity: 0; }
+    }
+    @keyframes sh25 {
+      0%, 50.96% { opacity: 0; }
+      52.00% { opacity: 1; }
+      53.04%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #hero, #all, #sub, #stack, #sheen use { animation: none !important; }
+      #sheen use { opacity: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCF6E8"/>
+      <stop offset="0.42" stop-color="#F2E6CE"/>
+      <stop offset="1" stop-color="#D4AF6A"/>
+    </linearGradient>
+    <linearGradient id="sh0" gradientUnits="userSpaceOnUse" x1="-160" y1="0" x2="180" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh1" gradientUnits="userSpaceOnUse" x1="-112" y1="0" x2="228" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh2" gradientUnits="userSpaceOnUse" x1="-64" y1="0" x2="276" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh3" gradientUnits="userSpaceOnUse" x1="-16" y1="0" x2="324" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh4" gradientUnits="userSpaceOnUse" x1="32" y1="0" x2="372" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh5" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="420" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh6" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="468" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh7" gradientUnits="userSpaceOnUse" x1="176" y1="0" x2="516" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh8" gradientUnits="userSpaceOnUse" x1="224" y1="0" x2="564" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh9" gradientUnits="userSpaceOnUse" x1="272" y1="0" x2="612" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh10" gradientUnits="userSpaceOnUse" x1="320" y1="0" x2="660" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh11" gradientUnits="userSpaceOnUse" x1="368" y1="0" x2="708" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh12" gradientUnits="userSpaceOnUse" x1="416" y1="0" x2="756" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh13" gradientUnits="userSpaceOnUse" x1="464" y1="0" x2="804" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh14" gradientUnits="userSpaceOnUse" x1="512" y1="0" x2="852" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh15" gradientUnits="userSpaceOnUse" x1="560" y1="0" x2="900" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh16" gradientUnits="userSpaceOnUse" x1="608" y1="0" x2="948" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh17" gradientUnits="userSpaceOnUse" x1="656" y1="0" x2="996" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh18" gradientUnits="userSpaceOnUse" x1="704" y1="0" x2="1044" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh19" gradientUnits="userSpaceOnUse" x1="752" y1="0" x2="1092" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh20" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1140" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh21" gradientUnits="userSpaceOnUse" x1="848" y1="0" x2="1188" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh22" gradientUnits="userSpaceOnUse" x1="896" y1="0" x2="1236" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh23" gradientUnits="userSpaceOnUse" x1="944" y1="0" x2="1284" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh24" gradientUnits="userSpaceOnUse" x1="992" y1="0" x2="1332" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sh25" gradientUnits="userSpaceOnUse" x1="1040" y1="0" x2="1380" y2="0">
+      <stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:#FFFFFF;stop-opacity:0.92"/>
+      <stop offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <text id="word" x="600" y="178" text-anchor="middle" textLength="680" lengthAdjust="spacing" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif" font-size="104" font-weight="700">MO Zarea</text>
+  </defs>
+
+  <rect width="1200" height="320" fill="#0B1220"/>
+
+  <g id="all">
+    <g id="hero">
+      <g id="depth">
+        <use href="#word" x="0.4" y="1.15" fill="#3A4B60"/>
+        <use href="#word" x="0.8" y="2.3" fill="#37485C"/>
+        <use href="#word" x="1.21" y="3.45" fill="#354559"/>
+        <use href="#word" x="1.61" y="4.6" fill="#334356"/>
+        <use href="#word" x="2.01" y="5.75" fill="#314053"/>
+        <use href="#word" x="2.41" y="6.9" fill="#2F3E50"/>
+        <use href="#word" x="2.82" y="8.05" fill="#2D3B4D"/>
+        <use href="#word" x="3.22" y="9.2" fill="#2C394A"/>
+        <use href="#word" x="3.62" y="10.35" fill="#2A3747"/>
+        <use href="#word" x="4.02" y="11.5" fill="#283444"/>
+        <use href="#word" x="4.43" y="12.65" fill="#263241"/>
+        <use href="#word" x="4.83" y="13.8" fill="#24303F"/>
+        <use href="#word" x="5.23" y="14.95" fill="#222E3C"/>
+        <use href="#word" x="5.63" y="16.1" fill="#212B39"/>
+        <use href="#word" x="6.04" y="17.25" fill="#1F2936"/>
+        <use href="#word" x="6.44" y="18.4" fill="#1D2734"/>
+        <use href="#word" x="6.84" y="19.55" fill="#1C2531"/>
+        <use href="#word" x="7.24" y="20.7" fill="#1A232F"/>
+        <use href="#word" x="7.65" y="21.85" fill="#18212C"/>
+        <use href="#word" x="8.05" y="23.0" fill="#161F29"/>
+        <use href="#word" x="8.45" y="24.15" fill="#151C27"/>
+        <use href="#word" x="8.85" y="25.3" fill="#131A24"/>
+        <use href="#word" x="9.26" y="26.45" fill="#111822"/>
+        <use href="#word" x="9.66" y="27.6" fill="#10161F"/>
+        <use href="#word" x="10.06" y="28.75" fill="#0E141D"/>
+        <use href="#word" x="10.46" y="29.9" fill="#0D121A"/>
+        <use href="#word" x="10.87" y="31.05" fill="#0B1017"/>
+        <use href="#word" x="11.27" y="32.2" fill="#090E15"/>
+        <use href="#word" x="11.67" y="33.35" fill="#080C12"/>
+        <use href="#word" x="12.07" y="34.5" fill="#060A10"/>
+      </g>
+      <use href="#word" x="-1.6" y="-1.6" fill="none" stroke="#D4AF6A" stroke-width="1.6" opacity="0.5"/>
+      <use href="#word" fill="url(#face)"/>
+      <g id="sheen">
+      <use href="#word" fill="url(#sh0)"/>
+      <use href="#word" fill="url(#sh1)"/>
+      <use href="#word" fill="url(#sh2)"/>
+      <use href="#word" fill="url(#sh3)"/>
+      <use href="#word" fill="url(#sh4)"/>
+      <use href="#word" fill="url(#sh5)"/>
+      <use href="#word" fill="url(#sh6)"/>
+      <use href="#word" fill="url(#sh7)"/>
+      <use href="#word" fill="url(#sh8)"/>
+      <use href="#word" fill="url(#sh9)"/>
+      <use href="#word" fill="url(#sh10)"/>
+      <use href="#word" fill="url(#sh11)"/>
+      <use href="#word" fill="url(#sh12)"/>
+      <use href="#word" fill="url(#sh13)"/>
+      <use href="#word" fill="url(#sh14)"/>
+      <use href="#word" fill="url(#sh15)"/>
+      <use href="#word" fill="url(#sh16)"/>
+      <use href="#word" fill="url(#sh17)"/>
+      <use href="#word" fill="url(#sh18)"/>
+      <use href="#word" fill="url(#sh19)"/>
+      <use href="#word" fill="url(#sh20)"/>
+      <use href="#word" fill="url(#sh21)"/>
+      <use href="#word" fill="url(#sh22)"/>
+      <use href="#word" fill="url(#sh23)"/>
+      <use href="#word" fill="url(#sh24)"/>
+      <use href="#word" fill="url(#sh25)"/>
+      </g>
+    </g>
+    <text id="sub" x="600" y="245" text-anchor="middle" textLength="452" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="27" fill="#F2E6CE">Full-Stack Developer</text>
+    <text id="stack" x="600" y="285" text-anchor="middle" textLength="486" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="17" fill="#D4AF6A">React &#183; Node.js &#183; Express &#183; MongoDB</text>
+  </g>
+</svg>

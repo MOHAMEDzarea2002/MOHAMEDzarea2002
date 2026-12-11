@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="ftTitle ftDesc">
+  <title id="ftTitle">Thanks for stopping by</title>
+  <desc id="ftDesc">A closing line: Thanks for stopping by, and the handle @MOHAMEDzarea2002.</desc>
+  <rect width="1200" height="120" fill="#0B1220"/>
+  <text x="600" y="48" text-anchor="middle" textLength="430" lengthAdjust="spacing" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#F2E6CE">Thanks for stopping by</text>
+  <line x1="500" y1="68" x2="700" y2="68" stroke="#D4AF6A" stroke-width="1.2" stroke-opacity="0.75"/>
+  <text x="600" y="93" text-anchor="middle" textLength="216" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="15" fill="#D4AF6A" letter-spacing="2">@MOHAMEDzarea2002</text>
+</svg>
