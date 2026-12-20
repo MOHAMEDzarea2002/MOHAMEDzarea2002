@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="ftTitle ftDesc">
-  <title id="ftTitle">Thanks for stopping by</title>
-  <desc id="ftDesc">A closing line: Thanks for stopping by, and the handle @MOHAMEDzarea2002.</desc>
-  <rect width="1200" height="120" fill="#0B1220"/>
-  <text x="600" y="48" text-anchor="middle" textLength="430" lengthAdjust="spacing" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#F2E6CE">Thanks for stopping by</text>
-  <line x1="500" y1="68" x2="700" y2="68" stroke="#D4AF6A" stroke-width="1.2" stroke-opacity="0.75"/>
-  <text x="600" y="93" text-anchor="middle" textLength="216" lengthAdjust="spacing" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="15" fill="#D4AF6A" letter-spacing="2">@MOHAMEDzarea2002</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="Thanks for visiting">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<path fill="url(#g)" fill-opacity="0.25"><animate attributeName="d" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0,70 C300,20 600,120 1200,70 L1200,160 L0,160Z;M0,80 C300,130 600,20 1200,80 L1200,160 L0,160Z;M0,70 C300,20 600,120 1200,70 L1200,160 L0,160Z"/></path>
+<path fill="url(#g)" fill-opacity="0.4"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0,85 C300,35 600,135 1200,85 L1200,160 L0,160Z;M0,95 C300,145 600,35 1200,95 L1200,160 L0,160Z;M0,85 C300,35 600,135 1200,85 L1200,160 L0,160Z"/></path>
+<path fill="url(#g)" fill-opacity="0.9"><animate attributeName="d" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0,102 C300,52 600,152 1200,102 L1200,160 L0,160Z;M0,112 C300,162 600,52 1200,112 L1200,160 L0,160Z;M0,102 C300,52 600,152 1200,102 L1200,160 L0,160Z"/></path>
+<text x="600" y="132" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#0b0d17">Built with care in Egypt · Thanks for stopping by</text>
 </svg>
